@@ -34,6 +34,10 @@ A completed Windows Server lab in which I configured scheduled backups, performe
 9. Compared the recovered files with the expected content.
 10. Documented recovery limitations and operational considerations.
 
+## Repairs and remediation performed
+
+The first validation run did not use the intended backup destination and scope. I corrected the destination and selected data, reviewed the backup events, ran the job again and then completed an alternate-location restore. The recovered files were compared with the expected test data before the lab was marked complete.
+
 ## Validation commands
 
 ```powershell
@@ -76,6 +80,8 @@ The server completed the configured backup successfully, and selected files were
 - No real backup data or sensitive file content is included.
 - Backup locations and server identifiers are generalized.
 - The lab was completed in a controlled non-production environment.
+
+**This was tested by me to be working. User experience may vary.**
 
 ## Author
 
